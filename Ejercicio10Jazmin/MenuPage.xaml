@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ejercicio10Jazmin.MenuPage"
+             Title="MenuPage">
+    <VerticalStackLayout Spacing="25" Padding="30" VerticalOptions="Center" HorizontalOptions="Center">
+
+        <Label Text="Bienvenido al Menú"
+               FontSize="26"
+               FontAttributes="Bold"
+               TextColor="#2C3E50"
+               HorizontalOptions="Center" />
+
+        <Label Text="Presiona el siguiente botón para navegar a la siguiente pantalla."
+               FontSize="14"
+               TextColor="Gray"
+               HorizontalOptions="Center"
+               HorizontalTextAlignment="Center" />
+
+        <Button Text="Ir a Detalles"
+                Clicked="OnIrADetallesClicked"
+                BackgroundColor="#3498DB"
+                TextColor="White"
+                FontAttributes="Bold"
+                CornerRadius="8"
+                HeightRequest="50"
+                WidthRequest="200" />
+
+    </VerticalStackLayout>
+</ContentPage>
